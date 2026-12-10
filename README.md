@@ -2,7 +2,7 @@
 
 A small React app for keeping track of the five daily prayers.
 
-**Live:** https://USERNAME.github.io/salah-tracker/
+**Live:** https://eslamadelzahran4-source.github.io/salah-tracker/
 
 ## What it does
 
